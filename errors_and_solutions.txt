@@ -1,0 +1,51 @@
+ERROR LOG & FIXES (SUMO + TraCI)
+
+----------------------------------
+ERROR:
+FatalTraCIError: Connection closed by SUMO
+
+CAUSE:
+- SUMO crash করছে
+- wrong config / missing traffic light
+
+FIX:
+- sumocfg verify
+- GUI দিয়ে আগে run করে confirm
+- traffic light exist কিনা check:
+  traci.trafficlight.getIDList()
+
+----------------------------------
+ERROR:
+IndexError: tuple index out of range
+
+CAUSE:
+- traffic light নেই
+- tls_ids empty tuple
+
+FIX:
+if not tls_ids:
+    print("No traffic lights found")
+    exit()
+
+----------------------------------
+ERROR:
+edge 'A1' not known
+
+CAUSE:
+- routes.rou.xml এ invalid edge ID
+
+FIX:
+- netedit → inspect edge → exact ID copy
+- route file update
+
+----------------------------------
+ERROR:
+Could not connect to TraCI server
+
+CAUSE:
+- SUMO start হয়নি
+- wrong SUMO binary path
+
+FIX:
+- sumo-gui / sumo path correct
+- port free আছে কিনা check

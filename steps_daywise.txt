@@ -1,0 +1,69 @@
+PROJECT: SUMO + Traffic Signal Control (Day-wise Progress)
+
+=====================
+DAY 1
+=====================
+Goal:
+- SUMO install & GUI run
+- Simple network understand
+
+Completed:
+- SUMO version: 1.26.0
+- netedit দিয়ে grid network তৈরি
+- net.xml successfully generated
+- GUI তে network load হয়েছে
+
+Problems:
+- Edge name দেখা যাচ্ছিল না
+
+Solution:
+- netedit → Inspect mode → edge select করলে ID দেখা যায়
+- GUI visualization এ edge name সবসময় show করে না
+
+=====================
+DAY 2
+=====================
+Goal:
+- Vehicle & route add
+- GUI দিয়ে simulation run
+
+Completed:
+- routes.rou.xml তৈরি
+- vehicle & flow add
+- sumocfg ফাইল তৈরি
+
+Problems:
+1) Vehicle দেখা যাচ্ছিল না
+2) "edge A1 not known" error
+
+Solution:
+- route file এ edge ID অবশ্যই net.xml এর সাথে match করতে হবে
+- wrong edge দিলে SUMO crash করে
+
+=====================
+DAY 3
+=====================
+Goal:
+- TraCI দিয়ে signal control
+- Python ↔ SUMO connection
+
+Completed:
+- TraCI connection success
+- Traffic light IDs পাওয়া গেছে:
+  ('J0', 'J1', 'J2', 'J3', 'J4', 'J5')
+- Signal state read করা গেছে (rrrGGgrrrGGg)
+
+Problems:
+1) FatalTraCIError: Connection closed by SUMO
+2) No traffic lights found (IndexError)
+3) signal change হচ্ছিল না
+
+Solution:
+- netedit এ junction এ traffic light manually add করতে হয়
+- traffic light না থাকলে TraCI empty tuple দেয়
+- SUMO config path absolute দিতে হয়
+- sumocfg তে net-file + route-file ঠিক থাকতে হবে
+
+Current Status:
+- SUMO + TraCI stable
+- Signals readable but logic fixed (static)

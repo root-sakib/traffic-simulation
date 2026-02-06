@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-02-07T02:02:46.436649+03:00 by Eclipse SUMO netedit 1.26.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Routes -->
+    <route id="r_0" edges="E0 E1 E2 E3 E4 E5 E0"/>
+    <route id="r_1" edges="E5 E11"/>
+    <route id="r_10" edges="E3 -E7"/>
+    <route id="r_11" edges="E4 E9"/>
+    <route id="r_12" edges="E4 E5 E10"/>
+    <route id="r_13" edges="E1 E6"/>
+    <route id="r_14" edges="E2 E16"/>
+    <route id="r_15" edges="E4 -E6 -E1 -E0 -E5 -E4 -E7"/>
+    <route id="r_16" edges="-E1"/>
+    <route id="r_17" edges="-E12 E1"/>
+    <route id="r_18" edges="E0 E12"/>
+    <route id="r_19" edges="-E1 E13"/>
+    <route id="r_2" edges="E7 E4"/>
+    <route id="r_20" edges="-E2 -E1"/>
+    <route id="r_21" edges="-E2 E14"/>
+    <route id="r_22" edges="-E16 E15"/>
+    <route id="r_23" edges="-E16 -E2"/>
+    <route id="r_24" edges="-E3 -E2"/>
+    <route id="r_25" edges="-E3 E15"/>
+    <route id="r_26" edges="-E3 -E2 E6 -E4"/>
+    <route id="r_27" edges="-E4 -E3"/>
+    <route id="r_28" edges="-E15 E16"/>
+    <route id="r_29" edges="-E15 E3"/>
+    <route id="r_3" edges="-E16 E3"/>
+    <route id="r_30" edges="-E15 -E2"/>
+    <route id="r_31" edges="-E14 E2"/>
+    <route id="r_32" edges="-E14 E6"/>
+    <route id="r_33" edges="-E14 -E1"/>
+    <route id="r_34" edges="-E13 E1"/>
+    <route id="r_35" edges="-E13 -E0"/>
+    <route id="r_36" edges="-E13 E12"/>
+    <route id="r_37" edges="-E11 E0"/>
+    <route id="r_38" edges="-E11 -E5"/>
+    <route id="r_39" edges="-E11 E10"/>
+    <route id="r_4" edges="E2 E15"/>
+    <route id="r_40" edges="-E10 E0"/>
+    <route id="r_41" edges="-E10 E11"/>
+    <route id="r_42" edges="-E10 -E5"/>
+    <route id="r_43" edges="-E9 E5"/>
+    <route id="r_44" edges="-E9 -E6"/>
+    <route id="r_45" edges="-E5 -E6"/>
+    <route id="r_46" edges="-E9 -E4"/>
+    <route id="r_47" edges="-E8 E4"/>
+    <route id="r_48" edges="-E8 -E3"/>
+    <route id="r_49" edges="-E8 -E7"/>
+    <route id="r_5" edges="E1 E14"/>
+    <route id="r_6" edges="E0 E13"/>
+    <route id="r_7" edges="E6 E5"/>
+    <route id="r_8" edges="E6 E9"/>
+    <route id="r_9" edges="E3 E8"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <trip id="t_0" depart="0.00" from="E11" to="E11"/>
+    <trip id="t_1" depart="0.00" from="E11" to="E11"/>
+    <trip id="t_10" depart="0.00" color="0,223,255" from="-E15" to="-E15"/>
+    <trip id="t_11" depart="0.00" color="0,255,200" from="-E14" to="-E14"/>
+    <trip id="t_12" depart="0.00" color="0,255,125" from="-E13" to="-E13"/>
+    <trip id="t_13" depart="0.00" color="0,255,45" from="-E12" to="-E12"/>
+    <trip id="t_14" depart="0.00" color="63,255,0" from="E1" to="E1"/>
+    <trip id="t_15" depart="0.00" color="146,255,0" from="E2" to="E2"/>
+    <trip id="t_16" depart="0.00" color="202,255,0" from="E16" to="E16"/>
+    <trip id="t_17" depart="0.00" color="255,234,0" from="-E7" to="-E7"/>
+    <trip id="t_18" depart="0.00" color="255,148,0" from="E8" to="E8"/>
+    <trip id="t_19" depart="0.00" color="255,57,0" from="E9" to="E9"/>
+    <trip id="t_2" depart="0.00" color="0,255,3" from="E11" to="E11"/>
+    <trip id="t_20" depart="0.00" color="255,0,4" from="E5" to="E5"/>
+    <trip id="t_21" depart="0.00" color="255,0,91" from="-E11" to="-E11"/>
+    <trip id="t_22" depart="0.00" color="255,0,151" from="E12" to="E12"/>
+    <trip id="t_23" depart="0.00" color="255,0,240" from="E0" to="E0"/>
+    <trip id="t_24" depart="0.00" color="207,0,255" from="-E0" to="-E0"/>
+    <trip id="t_25" depart="0.00" color="136,0,255" from="-E1" to="-E1"/>
+    <trip id="t_26" depart="0.00" color="65,0,255" from="-E6" to="-E6"/>
+    <trip id="t_27" depart="0.00" color="0,7,255" from="E6" to="E6"/>
+    <trip id="t_28" depart="0.00" color="0,92,255" from="-E3" to="-E3"/>
+    <trip id="t_29" depart="0.00" color="0,223,255" from="E3" to="E3"/>
+    <trip id="t_3" depart="0.00" color="255,0,9" from="E11" to="E11"/>
+    <trip id="t_30" depart="0.00" color="0,255,211" from="-E4" to="-E4"/>
+    <trip id="t_31" depart="0.00" color="0,255,124" from="E4" to="E4"/>
+    <trip id="t_32" depart="0.00" color="39,255,0" from="-E5" to="-E5"/>
+    <trip id="t_33" depart="0.00" color="160,255,0" from="E13" to="E13"/>
+    <trip id="t_34" depart="0.00" color="255,227,0" from="E14" to="E14"/>
+    <trip id="t_35" depart="0.00" color="255,102,0" from="-E2" to="-E2"/>
+    <trip id="t_36" depart="0.00" color="255,0,28" from="E15" to="E15"/>
+    <trip id="t_4" depart="0.00" color="255,0,222" from="E10" to="E10"/>
+    <trip id="t_5" depart="0.00" color="177,0,255" from="-E10" to="-E10"/>
+    <trip id="t_6" depart="0.00" color="112,0,255" from="-E9" to="-E9"/>
+    <trip id="t_7" depart="0.00" color="1,0,255" from="-E8" to="-E8"/>
+    <trip id="t_8" depart="0.00" color="0,87,255" from="E7" to="E7"/>
+    <trip id="t_9" depart="0.00" color="0,173,255" from="-E16" to="-E16"/>
+</routes>

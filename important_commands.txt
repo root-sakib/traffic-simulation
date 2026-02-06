@@ -1,0 +1,29 @@
+IMPORTANT COMMANDS & PATHS
+
+Run SUMO GUI:
+sumo-gui -c Lane_Gui.sumocfg
+
+Check network:
+netedit LaneGui.net.xml
+
+Python TraCI start:
+traci.start([
+  "sumo-gui",
+  "-c", "Lane_Gui.sumocfg",
+  "--step-length", "1"
+])
+
+Get traffic lights:
+traci.trafficlight.getIDList()
+
+Get signal state:
+traci.trafficlight.getRedYellowGreenState(tls_id)
+
+Set signal:
+traci.trafficlight.setRedYellowGreenState(tls_id, "GGgrrrGGgrrr")
+
+Common files:
+- *.net.xml  → network
+- *.rou.xml  → routes
+- *.sumocfg  → config
+- day3_control.py → TraCI logic
